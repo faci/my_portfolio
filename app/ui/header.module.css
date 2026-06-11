@@ -18,13 +18,6 @@
   cursor: pointer;
 }
 
-.line_draw {
-  position: absolute;
-  top: 5px;
-  left: -50px;
-  transform: rotate(30deg);
-}
-
 @media (max-width: 750px) {
   .header__container {
     padding: 23px 25px;

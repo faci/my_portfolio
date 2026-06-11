@@ -2,193 +2,52 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    gap: 30px;
-
-    h3 {
-        font-size: 42px;
-    }
-}
-
-.content {
-    display: flex;
-    flex-direction: column;
+    align-items: start;
+  
     width: 100%;
-}
+    max-width: 1100px;
+  }
 
-.mobile_content {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    font-size: 12px;
-}
-
-.hard_skills_list li:not(:last-of-type) {
-    margin-bottom: 25px;
-}
-
-.content__element {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-top: 35px;
-}
-
-.content__list {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 20px;
-    font-size: 18px;
-    width: 100%;
-}
-
-.content__list ul {
+.skills_list {
     list-style: none;
-    padding: 0;
+  
+    display: grid;
+  
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 14px;
+  
+    width: 100%;
+}
+
+.element {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  
+    gap: 0.4rem;
+  
+    padding: 12px 10px;
+  
+    border-radius: 12px;
+  
+    border: 1px solid #27272a;
+  
+    transition: all 0.2s ease;
+  
+    min-height: 90px;
+}
+
+.element:hover {
+    transform: translateY(-3px);
+    border-color: rgba(255, 255, 255, 0.12);
 }
 
 .icon {
-    font-size: 42px;
-}
-
-.content__list__element {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-start;
-    align-items: center;
-    gap: 15px;
-}
-
-.content__list__element:hover {
-    cursor: pointer;
-
-    .tooltipWrapper {
-        background-color: #FCAF45;
-    }
-}
-
-.title {
-    font-size: clamp(2.5rem, 8vw, 4rem);
-}
-
-.subtitle {
-    max-width: 80%;
-}
-
-.soft_title {
-    align-self: end;
-}
-
-.line_draw {
-    position: absolute;
-    width: 200px;
-    top: 10px;
-    left: 20%;
-}
-
-.title_box {
-    position: relative;
-}
-
-.content__element_title_box {
-    position: relative;
-    margin-bottom: 30px;
-}
-
-.circle_draw {
-    position: absolute;
-    top: -95px;
-    left: -55px;
-}
-
-.tooltipWrapper {
-    position: relative;
-    display: inline-block;
-}
-
-.tooltip {
-    position: absolute;
-    bottom: 100.1%;
-    left: 180.1%;
-    transform: translateX(-50%);
-    background-color: #333;
-    color: #fff;
-    padding: 6px 10px;
-    border-radius: 6px;
     font-size: 12px;
-    white-space: nowrap;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s ease;
-    z-index: 10;
-    overflow: hidden;
-    width: 220px;
-    display: none;
 }
 
-.tooltipWrapper:hover .tooltip {
-    opacity: 1;
-    pointer-events: auto;
-}
-
-.tooltip__text {
-    white-space: normal;
-}
-
-.tooltip_hard {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    overflow: hidden;
-    justify-content: space-between;
-    gap: 25px;
-    display: none;
-}
-
-.tooltip_hard {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 25px;
-    display: none;
-}
-
-@media (min-width: 600px) {
-    .content {
-        flex-direction: row;
-    }
-
-    .content__list {
-        width: auto;
-        align-items: center;
-    }
-
-    .mobile_content {
-        display: none;
-    }
-
-    .tooltip_hard {
-        display: block;
-    }
-
-    .tooltip_soft {
-        display: block;
-    }
-
-    .content__element {
-        margin-top: 0;
-    }
-
-    .hard_skills_list li:not(:last-of-type) {
-        margin-bottom: 10px;
-    }
-
-    .line_draw {
-        top: 40px;
-        transform: rotate(5deg);
-    }
+.label {
+    font-size: 12px;
+    color: #d1d5db;
 }

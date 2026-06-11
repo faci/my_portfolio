@@ -1,0 +1,74 @@
+.diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto;
+
+  background: transparent;
+}
+
+/* --- Node base --- */
+.diagram-node {
+  min-width: 180px;
+
+  padding: 14px 20px;
+
+  border-radius: 12px;
+
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+
+  border: 1px solid #27272a;
+  background: #111827;
+
+  color: #fafafa;
+
+  transition: all 0.2s ease;
+}
+
+/* hover premium feel */
+.diagram-node:hover {
+  transform: translateY(-2px);
+  border-color: #3f3f46;
+}
+
+/* --- Variants --- */
+.diagram-node--success {
+  border-color: rgba(52, 211, 153, 0.25);
+  background: rgba(52, 211, 153, 0.05);
+}
+
+.diagram-node--warning {
+  border-color: rgba(250, 204, 21, 0.25);
+  background: rgba(250, 204, 21, 0.05);
+}
+
+/* optional: blue / default accent */
+.diagram-node--primary {
+  border-color: rgba(59, 130, 246, 0.25);
+  background: rgba(59, 130, 246, 0.05);
+}
+
+/* --- Arrow --- */
+.diagram-arrow {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1;
+}
+
+/* --- Layout split --- */
+.split {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}

@@ -1,63 +1,50 @@
 .container {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    margin-bottom: 30px;
-    margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  gap: 1rem;
+
+  margin-bottom: 30px;
+  margin-top: 25px;
+
+  width: 100%;
+  max-width: 1100px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 0.9fr 2.1fr;
+  gap: 2rem;
+  width: 100%;
+  align-items: start;
 }
 
 .title {
-    font-size: clamp(2.5rem, 8vw, 4rem);
-    color: white;
-    text-align: center;
+  align-self: flex-start;
 }
 
 .experience_list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-    padding: 30px;
+  list-style: none;
+  display: grid;
+
+  grid-template-columns: repeat(1fr, 3);
+  gap: 2rem;
+
+  width: 100%;
+  top: 100px;
+  align-self: start;
 }
 
-.title_container {
-    position: relative;
+@media (max-width: 1024px) {
+  .experience_list {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-.line_draw {
-    position: absolute;
-    width: 200px;
-    top: 10px;
-    left: 20%;
-}
-
-@media (min-width: 600px) {
-    .line_draw {
-        top: 40px;
-        transform: rotate(5deg);
-    }
-}
-
-.subtitle {
-    margin-bottom: 30px;
-}
-  
-@media (min-width: 770px) {
-    .experience_list {
-      flex-direction: row;
-      overflow-x: auto;
-      gap: 3rem;
-      scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch;
-      padding-bottom: 1rem;
-    }
-  
-    .experience_list li {
-      scroll-snap-align: start;
-      flex: 0 0 auto;
-    }
+@media (max-width: 768px) {
+  .experience_list {
+    grid-template-columns: 1fr;
+  }
 }

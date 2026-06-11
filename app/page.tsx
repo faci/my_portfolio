@@ -1,10 +1,10 @@
 import styles from "./page.module.css";
 import Hero from "./components/hero";
 import Intro from "./components/intro";
-import Certifications from "./components/certifications";
 import Skills from "./components/skills";
 import Experiences from "./components/experiences";
 import Contact from "./components/contact";
+import Principles from "./components/principles";
 
 export default function Home() {
   return (
@@ -13,8 +13,8 @@ export default function Home() {
         <Hero />
         <Intro />
         <Experiences />
+        <Principles />
         <Skills />
-        <Certifications />
         <Contact />
       </main>
     </div>
