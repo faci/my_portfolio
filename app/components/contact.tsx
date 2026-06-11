@@ -5,8 +5,8 @@ export default function Contact() {
   return (
     <section id="contact" className={styles.container}>
       <div className={styles.title}>
-        <h3>Let's build something.</h3>
-        <span>I'm open to remote opportunities and exciting project.</span>
+        <h3>Let&apos;s build something.</h3>
+        <span>I&apos;m open to remote opportunities and exciting project.</span>
       </div>
 
       <div className={styles.links}>
