@@ -18,7 +18,11 @@
   grid-template-columns: 0.9fr 2.1fr;
   gap: 2rem;
   width: 100%;
-  align-items: start;
+  align-items: flex-start;
+}
+
+.has_schema {
+  align-items: flex-start;
 }
 
 .title {
@@ -44,7 +48,23 @@
 }
 
 @media (max-width: 768px) {
+  .impact_content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .impact_content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
   .experience_list {
+    grid-template-columns: 1fr;
+  }
+
+  .content {
     grid-template-columns: 1fr;
   }
 }

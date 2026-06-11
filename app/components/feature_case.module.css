@@ -13,21 +13,9 @@
   align-items: start;
 }
 
-.feature_case__contanter {
+.feature_case__container {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
-  gap: 40px;
-}
-
-.with_schema {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 40px;
-}
-
-.no_schema {
-  display: grid;
-  grid-template-columns: 1fr;
   gap: 40px;
 }
 
@@ -151,7 +139,7 @@
 }
 
 @media (max-width: 768px) {
-  .impact_content {
+  .feature_case__container {
     grid-template-columns: 1fr;
   }
 }

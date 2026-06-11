@@ -11,8 +11,8 @@ export default function FeatureCase({ experience }: Props) {
   return (
     <div className={styles.feature_case}>
       <div
-        className={`${styles.feature_case__contanter} ${
-          experience.id == 1 ? styles.with_schema : styles.no_schema
+        className={`${styles.feature_case__container} ${
+          experience.id === 1 ? styles.has_schema : ""
         }`}
       >
         <div className={styles.content}>
