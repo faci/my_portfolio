@@ -15,6 +15,12 @@
 
 .feature_case__container {
   display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.has_schema {
+  display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 40px;
 }
